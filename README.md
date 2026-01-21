@@ -1,11 +1,11 @@
 # Blinkit Sales & Outlet Performance Dashboard  
 ### Power BI | Data Analytics Case Study
 
-This repository contains an end-to-end Power BI dashboard built to analyze Blinkit’s sales performance, product mix, customer ratings, and outlet operations. The goal of this project is to understand key business drivers and identify actionable insights using interactive visualizations.
+This repository contains an end-to-end Power BI dashboard built to analyze Blinkit√ïs sales performance, product mix, customer ratings, and outlet operations. The goal of this project is to understand key business drivers and identify actionable insights using interactive visualizations.
 
 ---
 
-## ?? **Objective**
+##  **Objective**
 The aim of this project is to:
 - Analyze sales trends across product categories  
 - Compare outlet performance by size, type, and tier  
@@ -15,7 +15,7 @@ The aim of this project is to:
 
 ---
 
-## ?? **Key Features of Dashboard**
+##  **Key Features of Dashboard**
 - **KPI Cards**: Total Sales, Average Sales, Total Items Sold, Average Rating  
 - **Category-Level Analysis**: Sales contribution across product categories  
 - **Fat Content Breakdown**: Low Fat vs Regular comparison  
@@ -25,7 +25,7 @@ The aim of this project is to:
 
 ---
 
-## ?? **Major Insights**
+##  **Major Insights**
 - Total sales exceed **$1.2M**, indicating strong demand across categories.  
 - Low-fat products perform slightly better, showing health-conscious purchasing behavior.  
 - Fruits & Vegetables, Snack Foods, and Household items dominate sales.  
@@ -34,7 +34,7 @@ The aim of this project is to:
 
 ---
 
-## ?? **Project Files**
+##  **Project Files**
 | File | Description |
 |------|-------------|
 | `Blinkit-analysis.pbix` | Main Power BI dashboard |
@@ -42,7 +42,7 @@ The aim of this project is to:
 
 ---
 
-## ??? **Tools & Technologies**
+##  **Tools & Technologies**
 - **Power BI Desktop**  
 - **Power Query** (Data cleaning & transformation)  
 - **DAX (Data Analysis Expressions)**  
@@ -50,7 +50,7 @@ The aim of this project is to:
 
 ---
 
-## ?? **How to Use**
+##  **How to Use**
 1. Download the `.pbix` file from this repository  
 2. Open it in **Power BI Desktop**  
 3. Explore interactive charts, slicers, and KPIs  
@@ -58,7 +58,7 @@ The aim of this project is to:
 
 ---
 
-## ?? **Use Cases**
+##  **Use Cases**
 This project can be used for:
 - Learning Power BI dashboard building  
 - Understanding FMCG (Fast-Moving Consumer Goods) analytics  
@@ -67,12 +67,13 @@ This project can be used for:
 
 ---
 
-## ?? **Notes**
+##  **Notes**
 This dashboard is created purely for **learning and data analysis practice purposes**.  
 The dataset is publicly available and the project does not represent real business operations.
 
 ---
 
-## ????? **Author**
+##  **Author**
 **Lakshay**  
 Power BI & Data Analytics Enthusiast  
+
